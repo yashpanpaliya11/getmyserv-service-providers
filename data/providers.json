@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Arjun Mehta",
+    "category": "Plumbing",
+    "city": "Mumbai",
+    "description": "Fixes leaking taps, clears blocked drains and installs bathroom fittings."
+  },
+  {
+    "id": 2,
+    "name": "Priya Nair",
+    "category": "Cleaning",
+    "city": "Bengaluru",
+    "description": "Deep cleans kitchens, bathrooms and entire homes before a move."
+  },
+  {
+    "id": 3,
+    "name": "Ravi Kumar",
+    "category": "Electrical",
+    "city": "Delhi",
+    "description": "Repairs faulty wiring and installs ceiling fans, lights and switches."
+  },
+  {
+    "id": 4,
+    "name": "Kabir Shah",
+    "category": "Carpentry",
+    "city": "Pune",
+    "description": "Builds fitted shelves and cabinets, and repairs wooden furniture."
+  },
+  {
+    "id": 5,
+    "name": "Ananya Rao",
+    "category": "Painting",
+    "city": "Hyderabad",
+    "description": "Paints interiors, creates accent walls and touches up chipped trim."
+  },
+  {
+    "id": 6,
+    "name": "Imran Sheikh",
+    "category": "Cleaning",
+    "city": "Mumbai",
+    "description": "Steam cleans sofas, rugs and mattresses to lift stains and odours."
+  },
+  {
+    "id": 7,
+    "name": "Kavya Menon",
+    "category": "Electrical",
+    "city": "Bengaluru",
+    "description": "Finds electrical faults and fits new sockets and outdoor lighting."
+  },
+  {
+    "id": 8,
+    "name": "Mohan Joshi",
+    "category": "Plumbing",
+    "city": "Pune",
+    "description": "Replaces damaged pipes and restores water pressure in kitchens and baths."
+  },
+  {
+    "id": 9,
+    "name": "Tara Kapoor",
+    "category": "Carpentry",
+    "city": "Delhi",
+    "description": "Assembles flat-pack furniture and fixes sticking doors and drawers."
+  },
+  {
+    "id": 10,
+    "name": "Harjit Singh",
+    "category": "Painting",
+    "city": "Mumbai",
+    "description": "Prepares and paints exterior walls, balconies and window frames."
+  }
+]
